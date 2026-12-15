@@ -1,27 +1,25 @@
-<img src="docs/readme/cover.svg" width="100%" alt="bs-idk — illustrated project cover">
+<img src="docs/readme/cover.svg" width="100%" alt="Broke Studios — project illustration">
 
-<p><a href="index.html"><b>HQ source</b></a> · <a href="projects.html">Projects</a> · <a href="tasks.html">Tasks</a> · <a href="CHANGELOG.md">Changelog</a></p>
+<img src="docs/readme/access.svg" width="100%" alt="CLOSED · STUDIO PROJECT — Portfolio viewing only · proprietary studio material">
 
-Broke Studios is a game-development workspace and production hub. This repository contains the studio's project plans, research, tools and handoff pages, not a finished game build.
+<p><a href="#overview"><img src="docs/readme/action-0.svg" width="180" alt="Studio overview"></a> <a href="#roterritory"><img src="docs/readme/action-1.svg" width="180" alt="RoTerritory"></a> <a href="#project-rules"><img src="docs/readme/action-2.svg" width="180" alt="Project rules"></a></p>
 
-## Current project — RoTerritory
+## Overview
 
-<p><img src="assets/concept-target.jpg" width="68%" alt="Original RoTerritory concept mockup; not gameplay"></p>
+A game-development studio workspace for research, concepts and production planning. Its original game concepts and development resources are closed.
 
-Competitive territory expansion and tower-defense-inspired kingdom development. The current design calls for a connected miniature world. [Open the project brief](pocket-provinces.html) · [View the studio register](studio-register.json).
+## RoTerritory
 
-<details><summary>Inside the studio</summary>
+A territory-expansion game concept set in a connected miniature world. Concept and production planning are not a finished gameplay release.
 
-| Room | Purpose |
-|---|---|
-| [Scout](scout.html) | Research and discovery |
-| [Workshop](workshop.html) | Production workflow and tooling |
-| [Fieldbook](fieldbook.html) | Reference and methodology |
-| [Lookbook](lookbook.html) | Visual direction |
-| [Dispatch](dispatch.html) | Handoffs and updates |
+<details><summary>Development status</summary>
+
+The workspace records research, visual direction and development milestones. Playable-slice validation, multiplayer, persistence and art acceptance remain separate gates.
 
 </details>
 
-## Development status
+## Project rules
 
-Plans and concept art are not runtime evidence. Multiplayer, persistence, art direction and a playable vertical slice have separate acceptance gates. See [CHANGELOG.md](CHANGELOG.md) and the project brief for recorded progress.
+- Studio projects, assets, tools and original concepts are not licensed for public use or redistribution.
+- Do not copy, adapt, republish or present the studio's work as your own without permission.
+- Third-party references remain subject to their respective owners' rights.
