@@ -1,6 +1,6 @@
 <img src="docs/readme/cover.svg" width="100%" alt="Broke Studios — project illustration">
 
-<img src="docs/readme/access.svg" width="100%" alt="CLOSED · STUDIO PROJECT — Portfolio viewing only · proprietary studio material">
+<img src="docs/readme/access.svg" width="100%" alt="CLOSED SOURCE · STUDIO PROJECT — Original code and studio material proprietary">
 
 <p><a href="#overview"><img src="docs/readme/action-0.svg" width="180" alt="Studio overview"></a> <a href="#roterritory"><img src="docs/readme/action-1.svg" width="180" alt="RoTerritory"></a> <a href="#project-rules"><img src="docs/readme/action-2.svg" width="180" alt="Project rules"></a></p>
 
@@ -20,6 +20,6 @@ The workspace records research, visual direction and development milestones. Pla
 
 ## Project rules
 
-- Studio projects, assets, tools and original concepts are not licensed for public use or redistribution.
+- Users may use any released studio products as intended. Studio-owned source, original assets and development resources may not be copied, modified, reused or redistributed without permission.
 - Do not copy, adapt, republish or present the studio's work as your own without permission.
 - Third-party references remain subject to their respective owners' rights.
